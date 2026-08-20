@@ -1,0 +1,5 @@
+Register
+Name
+Email
+Password
+Confirm Password
