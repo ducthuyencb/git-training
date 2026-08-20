@@ -5,4 +5,4 @@ Learning Git Branch and Workflow.
 ## Development
 
 This project is under development.
-Project version: Development
+Project version: Develop Version
