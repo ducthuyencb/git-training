@@ -1,3 +1,5 @@
-# Git Training
+# Git Training — Bài 1 đến 12
 
-Learning Git Branch and Workflow.
+Branch, merge, conflict, stash, rebase, cherry-pick, reset/revert.
+
+📄 Bài làm đầy đủ: https://github.com/ducthuyencb/deepcode-git-training/blob/main/BAI-LAM.md
